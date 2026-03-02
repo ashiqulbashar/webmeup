@@ -1,0 +1,1143 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+  <meta charset="UTF-8" />\
+  <title>WebMeUp \'96 Websites & Analytics for Australian Small Businesses</title>\
+  <meta name="viewport" content="width=device-width, initial-scale=1" />\
+  <meta\
+    name="description"\
+    content="Websites and analytics dashboards that help Australian small businesses grow. From caf\'e9s to accountants \'97 we build sites that look great and show what's actually working."\
+  />\
+  <style>\
+    :root \{\
+      --bg: #0f172a;\
+      --bg-alt: #020617;\
+      --card-bg: #0b1220;\
+      --accent: #22c55e;\
+      --accent-soft: rgba(34, 197, 94, 0.12);\
+      --text: #e5e7eb;\
+      --muted: #9ca3af;\
+      --border: #1f2937;\
+      --danger: #ef4444;\
+      --font-main: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",\
+        sans-serif;\
+    \}\
+\
+    * \{\
+      box-sizing: border-box;\
+    \}\
+\
+    body \{\
+      margin: 0;\
+      font-family: var(--font-main);\
+      background: radial-gradient(circle at top, #1e293b 0, #020617 55%);\
+      color: var(--text);\
+      line-height: 1.6;\
+    \}\
+\
+    a \{\
+      color: inherit;\
+      text-decoration: none;\
+    \}\
+\
+    .page \{\
+      max-width: 1100px;\
+      margin: 0 auto;\
+      padding: 24px 20px 64px;\
+    \}\
+\
+    header \{\
+      display: flex;\
+      align-items: center;\
+      justify-content: space-between;\
+      gap: 16px;\
+      margin-bottom: 32px;\
+    \}\
+\
+    .logo \{\
+      display: flex;\
+      align-items: center;\
+      gap: 10px;\
+      font-weight: 600;\
+      letter-spacing: 0.04em;\
+    \}\
+\
+    .logo-mark \{\
+      width: 28px;\
+      height: 28px;\
+      border-radius: 9px;\
+      background: conic-gradient(from 160deg, #22c55e, #0ea5e9, #22c55e);\
+      display: flex;\
+      align-items: center;\
+      justify-content: center;\
+      font-size: 16px;\
+      color: #0b1120;\
+      font-weight: 700;\
+    \}\
+\
+    .tagline \{\
+      font-size: 13px;\
+      color: var(--muted);\
+    \}\
+\
+    nav \{\
+      display: flex;\
+      gap: 16px;\
+      font-size: 14px;\
+      color: var(--muted);\
+    \}\
+\
+    nav a \{\
+      padding: 6px 0;\
+    \}\
+\
+    nav a:hover \{\
+      color: var(--text);\
+    \}\
+\
+    .hero \{\
+      display: grid;\
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.3fr);\
+      gap: 32px;\
+      padding: 26px 24px 26px;\
+      border-radius: 24px;\
+      background: radial-gradient(circle at top left, #1f2937 0, #020617 60%);\
+      border: 1px solid rgba(148, 163, 184, 0.25);\
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.9);\
+      margin-bottom: 40px;\
+    \}\
+\
+    .hero-kicker \{\
+      font-size: 13px;\
+      text-transform: uppercase;\
+      letter-spacing: 0.18em;\
+      color: var(--muted);\
+      margin-bottom: 10px;\
+    \}\
+\
+    .hero h1 \{\
+      font-size: 32px;\
+      line-height: 1.15;\
+      margin: 0 0 14px;\
+    \}\
+\
+    .hero h1 span \{\
+      color: var(--accent);\
+    \}\
+\
+    .hero p \{\
+      margin: 0 0 18px;\
+      color: var(--muted);\
+      font-size: 14px;\
+    \}\
+\
+    .hero-badges \{\
+      display: flex;\
+      flex-wrap: wrap;\
+      gap: 10px;\
+      margin-bottom: 18px;\
+      font-size: 12px;\
+    \}\
+\
+    .badge \{\
+      padding: 4px 10px;\
+      border-radius: 999px;\
+      background: rgba(15, 23, 42, 0.9);\
+      border: 1px solid rgba(148, 163, 184, 0.4);\
+      color: var(--muted);\
+      display: inline-flex;\
+      align-items: center;\
+      gap: 6px;\
+    \}\
+\
+    .badge-dot \{\
+      width: 7px;\
+      height: 7px;\
+      border-radius: 999px;\
+      background: var(--accent);\
+      box-shadow: 0 0 0 4px var(--accent-soft);\
+    \}\
+\
+    .hero-actions \{\
+      display: flex;\
+      flex-wrap: wrap;\
+      gap: 12px;\
+      margin-bottom: 10px;\
+    \}\
+\
+    .btn-primary,\
+    .btn-ghost \{\
+      border-radius: 999px;\
+      padding: 10px 18px;\
+      font-size: 14px;\
+      font-weight: 500;\
+      border: 1px solid transparent;\
+      cursor: pointer;\
+      display: inline-flex;\
+      align-items: center;\
+      gap: 8px;\
+      white-space: nowrap;\
+      background: none;\
+      color: inherit;\
+    \}\
+\
+    .btn-primary \{\
+      background: linear-gradient(135deg, #22c55e, #16a34a);\
+      color: #052e16;\
+      box-shadow: 0 16px 35px rgba(22, 163, 74, 0.35);\
+    \}\
+\
+    .btn-primary:hover \{\
+      filter: brightness(1.05);\
+    \}\
+\
+    .btn-ghost \{\
+      border-color: rgba(148, 163, 184, 0.6);\
+      background: rgba(15, 23, 42, 0.85);\
+      color: var(--text);\
+    \}\
+\
+    .btn-ghost:hover \{\
+      border-color: var(--accent);\
+    \}\
+\
+    .hero-note \{\
+      font-size: 12px;\
+      color: var(--muted);\
+    \}\
+\
+    .hero-note strong \{\
+      color: var(--accent);\
+      font-weight: 600;\
+    \}\
+\
+    .hero-right \{\
+      padding: 14px 16px;\
+      border-radius: 18px;\
+      background: radial-gradient(circle at top, #1f2937 0, #020617 70%);\
+      border: 1px solid rgba(30, 64, 175, 0.7);\
+      position: relative;\
+      overflow: hidden;\
+    \}\
+\
+    .hero-right h3 \{\
+      margin: 0 0 10px;\
+      font-size: 14px;\
+      color: #bfdbfe;\
+      letter-spacing: 0.06em;\
+      text-transform: uppercase;\
+    \}\
+\
+    .mini-metric-row \{\
+      display: flex;\
+      justify-content: space-between;\
+      gap: 8px;\
+      margin-bottom: 12px;\
+      font-size: 12px;\
+    \}\
+\
+    .mini-metric \{\
+      flex: 1;\
+      padding: 8px 9px;\
+      border-radius: 12px;\
+      background: rgba(15, 23, 42, 0.85);\
+      border: 1px solid rgba(148, 163, 184, 0.3);\
+    \}\
+\
+    .mini-metric-label \{\
+      color: var(--muted);\
+      font-size: 11px;\
+    \}\
+\
+    .mini-metric-value \{\
+      font-weight: 600;\
+      margin-top: 3px;\
+    \}\
+\
+    .mini-metric-value.positive \{\
+      color: var(--accent);\
+    \}\
+\
+    .mini-metric-value.neutral \{\
+      color: #e5e7eb;\
+    \}\
+\
+    .mini-chart \{\
+      margin-top: 10px;\
+      height: 80px;\
+      border-radius: 12px;\
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(34, 197, 94, 0.07));\
+      position: relative;\
+      overflow: hidden;\
+    \}\
+\
+    .mini-chart-line \{\
+      position: absolute;\
+      inset: 16px 12px 10px;\
+      border-bottom: 1px solid rgba(148, 163, 184, 0.3);\
+      border-left: 1px solid rgba(148, 163, 184, 0.3);\
+    \}\
+\
+    .mini-chart-spark \{\
+      position: absolute;\
+      inset: 16px 12px 10px;\
+      background: linear-gradient(\
+        to right,\
+        rgba(56, 189, 248, 0.2),\
+        rgba(34, 197, 94, 0.5)\
+      );\
+      clip-path: polygon(0% 70%, 15% 60%, 30% 65%, 45% 50%, 60% 55%, 75% 35%, 90% 40%, 100% 25%, 100% 100%, 0% 100%);\
+      opacity: 0.9;\
+    \}\
+\
+    .mini-chart-dot \{\
+      position: absolute;\
+      right: 24px;\
+      top: 22px;\
+      width: 9px;\
+      height: 9px;\
+      border-radius: 999px;\
+      background: #22c55e;\
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2);\
+    \}\
+\
+    .hero-pill \{\
+      position: absolute;\
+      right: 14px;\
+      bottom: 14px;\
+      font-size: 11px;\
+      padding: 6px 10px;\
+      border-radius: 999px;\
+      background: rgba(15, 23, 42, 0.9);\
+      border: 1px solid rgba(148, 163, 184, 0.4);\
+      color: var(--muted);\
+      display: inline-flex;\
+      align-items: center;\
+      gap: 6px;\
+    \}\
+\
+    .section \{\
+      margin-bottom: 40px;\
+    \}\
+\
+    .section-header \{\
+      display: flex;\
+      justify-content: space-between;\
+      align-items: baseline;\
+      gap: 12px;\
+      margin-bottom: 16px;\
+    \}\
+\
+    .section-title \{\
+      font-size: 18px;\
+    \}\
+\
+    .section-kicker \{\
+      font-size: 12px;\
+      text-transform: uppercase;\
+      letter-spacing: 0.16em;\
+      color: var(--muted);\
+      margin-bottom: 4px;\
+    \}\
+\
+    .section-sub \{\
+      font-size: 13px;\
+      color: var(--muted);\
+    \}\
+\
+    .services-grid \{\
+      display: grid;\
+      grid-template-columns: repeat(3, minmax(0, 1fr));\
+      gap: 18px;\
+    \}\
+\
+    .card \{\
+      border-radius: 18px;\
+      padding: 16px 16px 14px;\
+      background: radial-gradient(circle at top, #020617 0, #020617 100%);\
+      border: 1px solid rgba(31, 41, 55, 0.9);\
+      box-shadow: 0 14px 30px rgba(15, 23, 42, 0.7);\
+    \}\
+\
+    .card-header-row \{\
+      display: flex;\
+      justify-content: space-between;\
+      align-items: baseline;\
+      gap: 12px;\
+      margin-bottom: 6px;\
+    \}\
+\
+    .card-title \{\
+      font-size: 15px;\
+      display: flex;\
+      align-items: center;\
+      gap: 6px;\
+    \}\
+\
+    .card-price \{\
+      font-size: 13px;\
+      color: var(--muted);\
+    \}\
+\
+    .chip \{\
+      display: inline-flex;\
+      align-items: center;\
+      gap: 4px;\
+      padding: 3px 7px;\
+      border-radius: 999px;\
+      font-size: 11px;\
+      background: rgba(15, 23, 42, 0.85);\
+      border: 1px solid rgba(148, 163, 184, 0.4);\
+      color: var(--muted);\
+      margin-bottom: 8px;\
+    \}\
+\
+    .chip.hot \{\
+      border-color: rgba(34, 197, 94, 0.8);\
+      color: var(--accent);\
+      background: rgba(22, 163, 74, 0.08);\
+    \}\
+\
+    .service-description \{\
+      font-size: 13px;\
+      color: var(--muted);\
+      margin-bottom: 10px;\
+    \}\
+\
+    .feature-list \{\
+      list-style: none;\
+      padding: 0;\
+      margin: 0 0 10px;\
+      font-size: 12px;\
+      color: var(--muted);\
+    \}\
+\
+    .feature-list li \{\
+      display: flex;\
+      align-items: flex-start;\
+      gap: 8px;\
+      margin-bottom: 5px;\
+    \}\
+\
+    .feature-check \{\
+      margin-top: 2px;\
+      font-size: 13px;\
+      color: var(--accent);\
+    \}\
+\
+    .card-footer \{\
+      display: flex;\
+      justify-content: space-between;\
+      align-items: center;\
+      gap: 10px;\
+      font-size: 11px;\
+      color: var(--muted);\
+      margin-top: 4px;\
+    \}\
+\
+    .btn-small \{\
+      border-radius: 999px;\
+      padding: 7px 12px;\
+      font-size: 12px;\
+      border: 1px solid rgba(148, 163, 184, 0.7);\
+      background: rgba(15, 23, 42, 0.85);\
+      color: var(--text);\
+      cursor: pointer;\
+    \}\
+\
+    .btn-small:hover \{\
+      border-color: var(--accent);\
+    \}\
+\
+    .why-grid \{\
+      display: grid;\
+      grid-template-columns: repeat(4, minmax(0, 1fr));\
+      gap: 14px;\
+      font-size: 13px;\
+    \}\
+\
+    .why-item \{\
+      border-radius: 14px;\
+      padding: 12px 12px 10px;\
+      background: rgba(15, 23, 42, 0.9);\
+      border: 1px solid rgba(31, 41, 55, 0.9);\
+    \}\
+\
+    .why-icon \{\
+      font-size: 16px;\
+      margin-bottom: 6px;\
+    \}\
+\
+    .why-title \{\
+      font-weight: 500;\
+      margin-bottom: 4px;\
+    \}\
+\
+    .why-text \{\
+      color: var(--muted);\
+      font-size: 12px;\
+    \}\
+\
+    .portfolio-grid \{\
+      display: grid;\
+      grid-template-columns: repeat(3, minmax(0, 1fr));\
+      gap: 16px;\
+      font-size: 13px;\
+    \}\
+\
+    .portfolio-card \{\
+      border-radius: 16px;\
+      padding: 12px;\
+      background: rgba(15, 23, 42, 0.9);\
+      border: 1px solid rgba(31, 41, 55, 0.9);\
+      display: flex;\
+      flex-direction: column;\
+      gap: 6px;\
+    \}\
+\
+    .portfolio-tag \{\
+      font-size: 11px;\
+      color: var(--muted);\
+      text-transform: uppercase;\
+      letter-spacing: 0.14em;\
+    \}\
+\
+    .portfolio-name \{\
+      font-weight: 500;\
+    \}\
+\
+    .portfolio-desc \{\
+      color: var(--muted);\
+      font-size: 12px;\
+    \}\
+\
+    .portfolio-link \{\
+      margin-top: 6px;\
+      font-size: 12px;\
+      color: #93c5fd;\
+    \}\
+\
+    .contact-layout \{\
+      display: grid;\
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.1fr);\
+      gap: 22px;\
+      align-items: start;\
+    \}\
+\
+    .contact-panel \{\
+      border-radius: 18px;\
+      padding: 16px;\
+      background: rgba(15, 23, 42, 0.95);\
+      border: 1px solid rgba(31, 41, 55, 0.9);\
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.8);\
+    \}\
+\
+    form \{\
+      display: grid;\
+      gap: 10px;\
+    \}\
+\
+    .field-group \{\
+      display: flex;\
+      flex-direction: column;\
+      gap: 4px;\
+      font-size: 13px;\
+    \}\
+\
+    label span \{\
+      color: var(--danger);\
+      margin-left: 1px;\
+    \}\
+\
+    input,\
+    select,\
+    textarea \{\
+      border-radius: 10px;\
+      border: 1px solid rgba(55, 65, 81, 0.9);\
+      padding: 7px 9px;\
+      font-size: 13px;\
+      font-family: inherit;\
+      background: #020617;\
+      color: var(--text);\
+      outline: none;\
+    \}\
+\
+    input:focus,\
+    select:focus,\
+    textarea:focus \{\
+      border-color: var(--accent);\
+      box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.35);\
+    \}\
+\
+    textarea \{\
+      min-height: 90px;\
+      resize: vertical;\
+    \}\
+\
+    .form-footer \{\
+      display: flex;\
+      flex-wrap: wrap;\
+      justify-content: space-between;\
+      align-items: center;\
+      gap: 10px;\
+      margin-top: 6px;\
+      font-size: 11px;\
+      color: var(--muted);\
+    \}\
+\
+    .email-link \{\
+      color: #a5b4fc;\
+      word-break: break-all;\
+    \}\
+\
+    footer \{\
+      border-top: 1px solid rgba(31, 41, 55, 0.9);\
+      margin-top: 40px;\
+      padding-top: 16px;\
+      font-size: 12px;\
+      color: var(--muted);\
+    \}\
+\
+    .footer-top \{\
+      display: flex;\
+      flex-wrap: wrap;\
+      justify-content: space-between;\
+      gap: 10px;\
+      margin-bottom: 8px;\
+    \}\
+\
+    .footer-brand \{\
+      font-weight: 500;\
+    \}\
+\
+    .social-links \{\
+      display: flex;\
+      gap: 12px;\
+    \}\
+\
+    .social-links a \{\
+      color: var(--muted);\
+    \}\
+\
+    .social-links a:hover \{\
+      color: var(--text);\
+    \}\
+\
+    .footer-bottom \{\
+      display: flex;\
+      flex-wrap: wrap;\
+      justify-content: space-between;\
+      gap: 10px;\
+    \}\
+\
+    @media (max-width: 880px) \{\
+      .hero \{\
+        grid-template-columns: minmax(0, 1fr);\
+      \}\
+\
+      .hero-right \{\
+        order: -1;\
+      \}\
+\
+      .services-grid \{\
+        grid-template-columns: repeat(2, minmax(0, 1fr));\
+      \}\
+\
+      .why-grid \{\
+        grid-template-columns: repeat(2, minmax(0, 1fr));\
+      \}\
+\
+      .portfolio-grid \{\
+        grid-template-columns: repeat(2, minmax(0, 1fr));\
+      \}\
+\
+      .contact-layout \{\
+        grid-template-columns: minmax(0, 1fr);\
+      \}\
+    \}\
+\
+    @media (max-width: 640px) \{\
+      header \{\
+        flex-direction: column;\
+        align-items: flex-start;\
+      \}\
+\
+      nav \{\
+        width: 100%;\
+        justify-content: flex-start;\
+        flex-wrap: wrap;\
+      \}\
+\
+      .hero \{\
+        padding: 20px 16px;\
+      \}\
+\
+      .hero h1 \{\
+        font-size: 26px;\
+      \}\
+\
+      .services-grid \{\
+        grid-template-columns: minmax(0, 1fr);\
+      \}\
+\
+      .why-grid,\
+      .portfolio-grid \{\
+        grid-template-columns: minmax(0, 1fr);\
+      \}\
+    \}\
+  </style>\
+</head>\
+<body>\
+  <div class="page">\
+    <header>\
+      <div>\
+        <div class="logo">\
+          <div class="logo-mark">W</div>\
+          <div>\
+            WebMeUp\
+            <div class="tagline">Websites & analytics for Aussie small business</div>\
+          </div>\
+        </div>\
+      </div>\
+      <nav>\
+        <a href="#services">Services</a>\
+        <a href="#why">Why us</a>\
+        <a href="#portfolio">Work</a>\
+        <a href="#contact">Free audit</a>\
+      </nav>\
+    </header>\
+\
+    <main>\
+      <!-- HERO -->\
+      <section class="hero" id="top">\
+        <div class="hero-left">\
+          <div class="hero-kicker">Websites & dashboards that grow with you</div>\
+          <h1>Websites & analytics that help <span>Australian businesses</span> grow</h1>\
+          <p>\
+            From caf\'e9s to accountants \'97 we build sites that look great <strong>and</strong> show you what's actually working.\
+            No confusing tech talk. Just results you can see.\
+          </p>\
+          <div class="hero-badges">\
+            <div class="badge">\
+              <div class="badge-dot"></div>\
+              Free 10\uc0\u8209 minute website audit\
+            </div>\
+            <div class="badge">Built on modern, fast tech</div>\
+            <div class="badge">Perfect for local service businesses</div>\
+          </div>\
+          <div class="hero-actions">\
+            <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView(\{behavior:'smooth'\})">\
+              Get Your Free Website Audit\
+              <span>\uc0\u8594 </span>\
+            </button>\
+            <button class="btn-ghost" onclick="document.getElementById('portfolio').scrollIntoView(\{behavior:'smooth'\})">\
+              View Our Work\
+            </button>\
+          </div>\
+          <div class="hero-note">\
+            2\'963 week average turnaround for most small business sites.\
+          </div>\
+        </div>\
+        <div class="hero-right" aria-hidden="true">\
+          <h3>Sample caf\'e9 dashboard</h3>\
+          <div class="mini-metric-row">\
+            <div class="mini-metric">\
+              <div class="mini-metric-label">Daily sales</div>\
+              <div class="mini-metric-value">$2,430</div>\
+            </div>\
+            <div class="mini-metric">\
+              <div class="mini-metric-label">Return customers</div>\
+              <div class="mini-metric-value positive">+18%</div>\
+            </div>\
+          </div>\
+          <div class="mini-metric-row">\
+            <div class="mini-metric">\
+              <div class="mini-metric-label">Website leads</div>\
+              <div class="mini-metric-value positive">+34%</div>\
+            </div>\
+            <div class="mini-metric">\
+              <div class="mini-metric-label">Avg. order value</div>\
+              <div class="mini-metric-value neutral">$18.40</div>\
+            </div>\
+          </div>\
+          <div class="mini-chart">\
+            <div class="mini-chart-line"></div>\
+            <div class="mini-chart-spark"></div>\
+            <div class="mini-chart-dot"></div>\
+          </div>\
+          <div class="hero-pill">\
+            <span style="width:8px;height:8px;border-radius:999px;background:#22c55e;"></span>\
+            See what's working at a glance\
+          </div>\
+        </div>\
+      </section>\
+\
+      <!-- SERVICES -->\
+      <section class="section" id="services">\
+        <div class="section-header">\
+          <div>\
+            <div class="section-kicker">Services</div>\
+            <h2 class="section-title">How we help your business</h2>\
+          </div>\
+          <div class="section-sub">\
+            Clear packages for Australian small businesses \'97 from \'93I just need a site\'94 to \'93show me the numbers\'94.\
+          </div>\
+        </div>\
+\
+        <div class="services-grid">\
+          <!-- Starter Website -->\
+          <article class="card">\
+            <div class="card-header-row">\
+              <div class="card-title">\uc0\u55356 \u57104  Starter Website</div>\
+              <div class="card-price">$800 \'96 $1,200</div>\
+            </div>\
+            <div class="chip">Best for new or growing locals</div>\
+            <p class="service-description">\
+              A clean, professional website that works on every device. Perfect for tradies, caf\'e9s, and local businesses who need an online presence fast.\
+            </p>\
+            <ul class="feature-list">\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>3\'965 pages (Home, About, Services, Contact, Gallery)</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Mobile\uc0\u8209 responsive design</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Contact forms & Google Maps</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Basic SEO setup</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>2 rounds of revisions</span>\
+              </li>\
+            </ul>\
+            <div class="card-footer">\
+              <button class="btn-small" onclick="document.getElementById('contact').scrollIntoView(\{behavior:'smooth'\})">\
+                Get Started\
+              </button>\
+              <span>Typical timeline: 2 weeks</span>\
+            </div>\
+          </article>\
+\
+          <!-- Professional Site + Analytics -->\
+          <article class="card">\
+            <div class="card-header-row">\
+              <div class="card-title">\uc0\u55357 \u56522  Professional Site + Analytics</div>\
+              <div class="card-price">$1,500 \'96 $2,500</div>\
+            </div>\
+            <div class="chip hot">Most popular for growing teams</div>\
+            <p class="service-description">\
+              Everything in Starter, plus a custom dashboard that shows exactly where your customers come from, what they do on your site, and what's making you money.\
+            </p>\
+            <ul class="feature-list">\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Full website build</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Google Analytics 4 setup</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Custom Looker Studio dashboard</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Monthly performance reports</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Training on how to read your data</span>\
+              </li>\
+            </ul>\
+            <div class="card-footer">\
+              <button class="btn-small" onclick="document.getElementById('contact').scrollIntoView(\{behavior:'smooth'\})">\
+                Get Started\
+              </button>\
+              <span>Ideal for lead\uc0\u8209 driven businesses</span>\
+            </div>\
+          </article>\
+\
+          <!-- Analytics Dashboard Only -->\
+          <article class="card">\
+            <div class="card-header-row">\
+              <div class="card-title">\uc0\u55357 \u56520  Analytics Dashboard Only</div>\
+              <div class="card-price">$500 \'96 $1,500</div>\
+            </div>\
+            <div class="chip">For businesses with an existing site</div>\
+            <p class="service-description">\
+              Already have a website? We'll connect your data and build a simple dashboard that answers your biggest business questions every single day.\
+            </p>\
+            <ul class="feature-list">\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Custom dashboard design</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Connect your existing data sources</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Automated monthly reports</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Mobile\uc0\u8209 friendly views</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>One\uc0\u8209 on\u8209 one training session</span>\
+              </li>\
+            </ul>\
+            <div class="card-footer">\
+              <button class="btn-small" onclick="document.getElementById('contact').scrollIntoView(\{behavior:'smooth'\})">\
+                Get Started\
+              </button>\
+              <span>Keep your current website in place</span>\
+            </div>\
+          </article>\
+        </div>\
+      </section>\
+\
+      <!-- WHY WEBMEUP -->\
+      <section class="section" id="why">\
+        <div class="section-header">\
+          <div>\
+            <div class="section-kicker">Why WebMeUp</div>\
+            <h2 class="section-title">Why Australian small businesses choose us</h2>\
+          </div>\
+          <div class="section-sub">\
+            Built for real\uc0\u8209 world operators who care more about bookings, calls, and sales than buzzwords.\
+          </div>\
+        </div>\
+        <div class="why-grid">\
+          <div class="why-item">\
+            <div class="why-icon">\uc0\u55356 \u57263 </div>\
+            <div class="why-title">Data\uc0\u8209 driven approach</div>\
+            <div class="why-text">\
+              We don't just build pretty websites. We show you what's working, what's not, and where to focus your energy.\
+            </div>\
+          </div>\
+          <div class="why-item">\
+            <div class="why-icon">\uc0\u55356 \u56806 \u55356 \u56826 </div>\
+            <div class="why-title">Built for Australian business</div>\
+            <div class="why-text">\
+              We understand local business needs \'97 from GST invoicing to Google Business optimisation and local search.\
+            </div>\
+          </div>\
+          <div class="why-item">\
+            <div class="why-icon">\uc0\u55357 \u56508 </div>\
+            <div class="why-title">Small business specialists</div>\
+            <div class="why-text">\
+              No corporate jargon. No hidden fees. Just clear communication and websites that help you grow.\
+            </div>\
+          </div>\
+          <div class="why-item">\
+            <div class="why-icon">\uc0\u9889 </div>\
+            <div class="why-title">Fast turnaround</div>\
+            <div class="why-text">\
+              Most projects are delivered in 2\'963 weeks, so you can get back to running your business.\
+            </div>\
+          </div>\
+        </div>\
+      </section>\
+\
+      <!-- PORTFOLIO -->\
+      <section class="section" id="portfolio">\
+        <div class="section-header">\
+          <div>\
+            <div class="section-kicker">Recent projects</div>\
+            <h2 class="section-title">A peek at what we build</h2>\
+          </div>\
+          <div class="section-sub">\
+            A few ways we've helped Aussie businesses turn their websites into growth tools.\
+          </div>\
+        </div>\
+        <div class="portfolio-grid">\
+          <article class="portfolio-card">\
+            <div class="portfolio-tag">Dashboard \'b7 Hospitality</div>\
+            <div class="portfolio-name">Melbourne Roasters \'97 Sales & Customer Dashboard</div>\
+            <div class="portfolio-desc">\
+              Custom Looker Studio dashboard tracking daily sales, peak hours, and customer return rates for a busy Melbourne caf\'e9.\
+            </div>\
+            <div class="portfolio-link">View dashboard screenshot \uc0\u8594 </div>\
+          </article>\
+\
+          <article class="portfolio-card">\
+            <div class="portfolio-tag">Website \'b7 Professional services</div>\
+            <div class="portfolio-name">Summit Accounting Group \'97 Professional Website</div>\
+            <div class="portfolio-desc">\
+              Clean, trust\uc0\u8209 building website for a Sydney accounting firm with integrated contact forms and clear service breakdown.\
+            </div>\
+            <div class="portfolio-link">View website screenshot \uc0\u8594 </div>\
+          </article>\
+\
+          <article class="portfolio-card">\
+            <div class="portfolio-tag">Dashboard \'b7 Trades</div>\
+            <div class="portfolio-name">SparkFix Electrical \'97 Lead Tracking System</div>\
+            <div class="portfolio-desc">\
+              Real\uc0\u8209 time dashboard showing where leads come from, response times, and conversion rates for a Brisbane electrician.\
+            </div>\
+            <div class="portfolio-link">View dashboard screenshot \uc0\u8594 </div>\
+          </article>\
+        </div>\
+      </section>\
+\
+      <!-- CONTACT -->\
+      <section class="section" id="contact">\
+        <div class="section-header">\
+          <div>\
+            <div class="section-kicker">Free audit</div>\
+            <h2 class="section-title">Ready to upgrade your business online?</h2>\
+          </div>\
+          <div class="section-sub">\
+            Get a free 10\uc0\u8209 minute audit of your current website (or competitor sites if you don't have one yet).\
+            We'll show you exactly what's costing you customers.\
+          </div>\
+        </div>\
+\
+        <div class="contact-layout">\
+          <div class="contact-panel">\
+            <!-- Netlify form -->\
+            <form\
+              name="webmeup-audit"\
+              method="POST"\
+              data-netlify="true"\
+              netlify-honeypot="bot-field"\
+            >\
+              <!-- Netlify hidden fields -->\
+              <input type="hidden" name="form-name" value="webmeup-audit" />\
+              <p style="display:none;">\
+                <label>\
+                  Don\'92t fill this out if you're human:\
+                  <input name="bot-field" />\
+                </label>\
+              </p>\
+\
+              <div class="field-group">\
+                <label for="name">Your Name<span>*</span></label>\
+                <input id="name" name="name" type="text" required />\
+              </div>\
+\
+              <div class="field-group">\
+                <label for="business">Business Name</label>\
+                <input id="business" name="business" type="text" />\
+              </div>\
+\
+              <div class="field-group">\
+                <label for="email">Email<span>*</span></label>\
+                <input id="email" name="email" type="email" required />\
+              </div>\
+\
+              <div class="field-group">\
+                <label for="phone">Phone</label>\
+                <input id="phone" name="phone" type="tel" />\
+              </div>\
+\
+              <div class="field-group">\
+                <label for="help">What do you need help with?<span>*</span></label>\
+                <select id="help" name="help" required>\
+                  <option value="">Please choose\'85</option>\
+                  <option>New Website</option>\
+                  <option>Website + Analytics</option>\
+                  <option>Dashboard Only</option>\
+                  <option>Not Sure Yet</option>\
+                </select>\
+              </div>\
+\
+              <div class="field-group">\
+                <label for="message">Message</label>\
+                <textarea\
+                  id="message"\
+                  name="message"\
+                  placeholder="Tell us a bit about your business and what you'd like to improve."\
+                ></textarea>\
+              </div>\
+\
+              <div class="form-footer">\
+                <button type="submit" class="btn-primary">\
+                  Send My Free Audit Request\
+                </button>\
+                <div>\
+                  Or email us directly:\
+                  <a class="email-link" href="mailto:hello@webmeup.com.au">\
+                    hello@webmeup.com.au\
+                  </a>\
+                </div>\
+              </div>\
+            </form>\
+          </div>\
+\
+          <div class="contact-panel">\
+            <h3 style="margin-top:0;font-size:15px;margin-bottom:6px;">What you'll get in your audit</h3>\
+            <ul class="feature-list" style="margin-bottom:10px;">\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Plain\uc0\u8209 English review of your current website or competitor sites</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Quick\uc0\u8209 win recommendations to stop losing leads and enquiries</span>\
+              </li>\
+              <li>\
+                <span class="feature-check">\uc0\u10003 </span>\
+                <span>Simple next steps, even if you don't work with us</span>\
+              </li>\
+            </ul>\
+            <p class="section-sub" style="margin-bottom:16px;">\
+              No pressure, no hard sell \'97 just practical advice tailored to your business.\
+            </p>\
+            <div class="card" style="padding:10px 12px;">\
+              <div style="font-size:12px;color:var(--muted);margin-bottom:4px;">\
+                How it works\
+              </div>\
+              <ol style="margin:0;padding-left:18px;font-size:12px;color:var(--muted);display:grid;gap:4px;">\
+                <li>You send through the form with a link (if you have one).</li>\
+                <li>We record a quick loom\uc0\u8209 style walkthrough with suggestions.</li>\
+                <li>You decide if you want to fix things yourself or have us help.</li>\
+              </ol>\
+            </div>\
+          </div>\
+        </div>\
+      </section>\
+    </main>\
+\
+    <footer>\
+      <div class="footer-top">\
+        <div>\
+          <div class="footer-brand">WebMeUp</div>\
+          <div>Websites & analytics for Australian small businesses</div>\
+        </div>\
+        <div class="social-links">\
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>\
+          <a href="#" aria-label="Instagram">Instagram</a>\
+          <a href="#" aria-label="Facebook">Facebook</a>\
+        </div>\
+      </div>\
+      <div class="footer-bottom">\
+        <div>\'a9 2025 WebMeUp. All rights reserved.</div>\
+        <div>\
+          ABN: (coming soon). You can register for an ABN for free in around 10 minutes at\
+          <a href="https://abr.gov.au" target="_blank" rel="noreferrer">abr.gov.au</a>.\
+        </div>\
+      </div>\
+    </footer>\
+  </div>\
+</body>\
+</html>\
+}
